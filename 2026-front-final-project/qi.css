@@ -1,0 +1,197 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Microsoft Yahei", sans-serif;
+      }
+      /* 顶部小导航 */
+      .top-bar {
+        background: #f1f1f1;
+        font-size: 12px;
+        padding: 6px 0;
+      }
+      .top-inner {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+      }
+      /* 头部搜索区 */
+      .header-wrap {
+        background: #fff;
+        border-bottom: 2px solid #e2231a;
+      }
+      header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        padding: 12px 0;
+      }
+      .logo {
+        color: #e2231a;
+        font-size: 32px;
+        font-weight: bold;
+        margin-right: 40px;
+      }
+      .search-box {
+        display: flex;
+        flex: 1;
+      }
+      .search-input {
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+        border: 2px solid #e2231a;
+        border-right: none;
+      }
+      .search-btn {
+        padding: 0 24px;
+        background-color: #e2231a;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      .header-link {
+        margin-left: 24px;
+        font-size: 14px;
+        color: #333;
+      }
+      /* 主导航 */
+      .main-nav-wrap {
+        background: #fff;
+      }
+      .main-nav {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+      }
+      .all-cat {
+        width: 200px;
+        background-color: #e2231a;
+        color: white;
+        padding: 10px;
+      }
+      .nav-list {
+        display: flex;
+        align-items: center;
+      }
+      /* 重点：a标签导航样式 */
+      .nav-item {
+        padding: 10px 16px;
+        font-size: 15px;
+        color: #333;
+        text-decoration: none;
+      }
+      .nav-item:hover {
+        color: #e2231a;
+      }
+      /* 首页：左侧分类 + 轮播 */
+      .banner-area {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        margin-top: 10px;
+      }
+      .left-category {
+        width: 200px;
+        background: #444;
+        color: #fff;
+      }
+      .cat-item {
+        padding: 8px 12px;
+        font-size: 14px;
+      }
+      .cat-item:hover {
+        background: #555;
+      }
+      .slider-wrap {
+        flex: 1;
+        height: 320px;
+        overflow: hidden;
+        position: relative;
+      }
+      .slider-img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+      }
+      .slider-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 36px;
+        height: 60px;
+        background: rgba(0, 0, 0, 0.3);
+        color: white;
+        border: none;
+        font-size: 20px;
+        cursor: pointer;
+      }
+      .prev {
+        left: 0;
+      }
+      .next {
+        right: 0;
+      }
+      /* 商品楼层 */
+      .floor-wrap {
+        width: 1200px;
+        margin: 30px auto;
+      }
+      .floor-title {
+        display: flex;
+        align-items: center;
+        margin-bottom: 16px;
+      }
+      .floor-line {
+        width: 4px;
+        height: 22px;
+        background: #e2231a;
+        margin-right: 8px;
+      }
+      .floor-name {
+        font-size: 22px;
+        font-weight: bold;
+      }
+      .goods-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 14px;
+      }
+      .goods-card {
+        background: #fff;
+        border: 1px solid #eee;
+        overflow: hidden;
+        transition: 0.2s;
+      }
+      .goods-card:hover {
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      }
+      .goods-img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+      .goods-info {
+        padding: 10px;
+      }
+      .goods-name {
+        font-size: 14px;
+        color: #333;
+        line-height: 1.4;
+        margin-bottom: 6px;
+      }
+      .goods-price {
+        color: #e2231a;
+        font-weight: bold;
+      }
+      /* 底部 */
+      footer {
+        background: #f1f1f1;
+        padding: 30px 0;
+        text-align: center;
+        font-size: 12px;
+        color: #666;
+      }
